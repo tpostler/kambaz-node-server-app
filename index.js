@@ -9,8 +9,12 @@ import db from "./Kambaz/Database/index.js";
 import UserRoutes from "./Kambaz/Users/routes.js";
 import CourseRoutes from "./Kambaz/Courses/routes.js";
 import ModulesRoutes from "./Kambaz/Modules/routes.js";
-import AssignmentsRoutes from "./Kambaz/Assignments/routes.js"
-import EnrollmentsRoutes from "./Kambaz/Enrollments/routes.js"
+import AssignmentsRoutes from "./Kambaz/Assignments/routes.js";
+import EnrollmentsRoutes from "./Kambaz/Enrollments/routes.js";
+
+import QuizRoutes from "./Kambaz/Quiz/routes.js";
+import QuestionRoutes from "./Kambaz/Question/routes.js";
+import quizAttemptRoute from "./Kambaz/QuizAttempt/routes.js";
 
 import session from "express-session";
 
@@ -48,6 +52,10 @@ CourseRoutes(app, db);
 ModulesRoutes(app, db);
 AssignmentsRoutes(app, db);
 EnrollmentsRoutes(app, db);
+
+QuizRoutes(app, db);
+QuestionRoutes(app, db);
+quizAttemptRoute(app, db);
 
 Hello(app);
 Lab5(app);
